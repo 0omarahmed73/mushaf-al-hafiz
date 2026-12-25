@@ -1,6 +1,6 @@
 # سياسة الخصوصية — مصحف الحافظ
 
-آخر تحديث: 26 نوفمبر 2026
+آخر تحديث: 25 ديسمبر 2026
 
 «مصحف الحافظ» تطبيق مجاني وغير تجاري لقراءة القرآن الكريم.
 
@@ -15,6 +15,9 @@
   فقط، ويُستعمل على هاتفك لحساب المواقيت، ولا يُرسل إلى أي جهة. لا يطلب التطبيق الموقع الدقيق ولا الموقع في الخلفية.
   يمكنك بدلًا من ذلك اختيار مدينتك من قائمة داخل التطبيق.
 - صلاحية **المنبّهات الدقيقة** (إن سمحت بها من إعدادات الهاتف) تُستعمل فقط لتصل تنبيهات الصلاة في وقتها بالضبط.
+- **ختمة العيلة** (اختيارية): صلاحية **الكاميرا** تُطلب فقط حين تضغط «اقرأ كودًا». تُقرأ الصورة على هاتفك ولا تُحفظ ولا تُرسل، ويمكنك
+  بدلًا منها اختيار صورة للكود. الكود الذي تعرضه أو ترسله بنفسك فيه اسم الختمة ورقمها العشوائي ورقم المشارك في قائمتها والأجزاء وما تمّ منها، وليس فيه
+  أسماء المشاركين ولا أي بيانات أخرى.
 
 للتواصل: https://github.com/0omarahmed73/mushaf-al-hafiz/issues
 
@@ -22,7 +25,7 @@
 
 # Privacy policy — Mushaf al-Hafiz
 
-Last updated: 26 November 2026
+Last updated: 25 December 2026
 
 Mushaf al-Hafiz is a free, non-commercial app for reading the Quran.
 
@@ -40,5 +43,9 @@ Mushaf al-Hafiz is a free, non-commercial app for reading the Quran.
   never asks for the precise or the background location. You can pick your city from a list in the app instead.
 - The **exact alarms** permission (if you allow it in the phone's settings) is used only so that prayer notifications
   arrive exactly on time.
+- **The family's khatma** (optional): the **camera** permission is asked for only when you tap «اقرأ كودًا» (read a code). The picture
+  is read on your phone, never kept and never sent; you can choose a picture of the code instead. A code you show or send yourself
+  holds the khatma's name, its random number, the participant's place in its list, the juz and which of them are done. It holds no
+  participants' names and no other data.
 
 Contact: https://github.com/0omarahmed73/mushaf-al-hafiz/issues
